@@ -1,0 +1,98 @@
+/**
+ * 全局设计令牌与 Element Plus 主题对齐（暖色餐饮 / 现代扁平）
+ */
+:root {
+  --app-primary: #ea580c;
+  --app-primary-hover: #c2410c;
+  --app-secondary: #d97706;
+  --app-accent-soft: #fff7ed;
+  --app-surface: #ffffff;
+  --app-bg: #f4f4f5;
+  --app-bg-mesh:
+    radial-gradient(ellipse 120% 80% at 100% -20%, rgba(234, 88, 12, 0.07), transparent 52%),
+    radial-gradient(ellipse 90% 70% at 0% 100%, rgba(217, 119, 6, 0.05), transparent 48%),
+    var(--app-bg);
+  --app-text: #18181b;
+  --app-text-secondary: #52525b;
+  --app-muted: #a1a1aa;
+  --app-border: rgba(24, 24, 27, 0.08);
+  --app-radius-sm: 10px;
+  --app-radius: 14px;
+  --app-radius-lg: 20px;
+  --app-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 40px -16px rgba(15, 23, 42, 0.12);
+  --app-shadow-hover: 0 24px 48px -20px rgba(15, 23, 42, 0.18);
+  --app-gradient: linear-gradient(135deg, #ea580c 0%, #c2410c 48%, #9a3412 100%);
+  --app-gradient-card: linear-gradient(145deg, #fff 0%, #fafafa 100%);
+  --app-price: #dc2626;
+
+  --el-color-primary: #ea580c;
+  --el-color-primary-light-3: #f97316;
+  --el-color-primary-light-5: #fb923c;
+  --el-color-primary-light-7: #fdba74;
+  --el-color-primary-light-8: #fed7aa;
+  --el-color-primary-light-9: #ffedd5;
+  --el-color-primary-dark-2: #c2410c;
+
+  --el-border-radius-base: 10px;
+  --el-border-radius-small: 8px;
+  --el-border-radius-round: 999px;
+  --el-card-border-radius: 14px;
+  --el-dialog-border-radius: 16px;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: var(--app-bg);
+  background-image: var(--app-bg-mesh);
+  background-attachment: fixed;
+  color: var(--app-text);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    '微软雅黑',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(234, 88, 12, 0.35) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(234, 88, 12, 0.35);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.el-card {
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-shadow);
+}
+
+.el-button--primary.is-plain {
+  --el-button-bg-color: var(--el-color-primary-light-9);
+  --el-button-border-color: var(--el-color-primary-light-5);
+  --el-button-text-color: var(--el-color-primary-dark-2);
+}
+
+.el-button--primary.is-plain:hover {
+  --el-button-bg-color: var(--el-color-primary-light-8);
+}
